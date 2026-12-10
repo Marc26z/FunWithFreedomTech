@@ -15,6 +15,7 @@ import { LoginArea } from '@/components/auth/LoginArea';
 import { VideoCard } from '@/components/VideoCard';
 import { VideoUploadForm } from '@/components/VideoUploadForm';
 import { ProfileZapButton } from '@/components/ProfileZapButton';
+import { SupportButton } from '@/components/SupportButton';
 import { FreedomTechStats } from '@/components/FreedomTechStats';
 import { RecentBlogPosts } from '@/components/RecentBlogPosts';
 import { useVideos } from '@/hooks/useVideos';
@@ -254,12 +255,13 @@ const Index = () => {
       </header>
 
       {/* Banner */}
-      <div className="w-full flex justify-center bg-background py-4">
+      <div className="w-full flex flex-col items-center justify-center bg-background py-4 gap-4">
         <img
           src="/FunWithFreedomTechLogo.png"
           alt="Fun With Freedom Tech"
           className="max-h-[280px] w-auto object-contain"
         />
+        <SupportButton />
       </div>
 
       {/* Live Stats */}
