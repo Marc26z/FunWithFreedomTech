@@ -64,7 +64,7 @@ export function SupportButton() {
       <ZapDialog target={author.event as unknown as Event}>
         <Button className="bg-[#484dd4] hover:bg-[#484dd4]/90 text-white gap-2">
           <Zap className="w-4 h-4" />
-          Support
+          Tips
         </Button>
       </ZapDialog>
     );
@@ -75,7 +75,7 @@ export function SupportButton() {
       <DialogTrigger asChild>
         <Button className="bg-[#484dd4] hover:bg-[#484dd4]/90 text-white gap-2">
           <ShoppingBag className="w-4 h-4" />
-          Support
+          Tips
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">

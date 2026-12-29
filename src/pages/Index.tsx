@@ -98,13 +98,13 @@ const Index = () => {
                 Blog
               </a>
               <a
-                href="https://primal.net/marc/support/"
+                href="https://coffee.funwithfreedomtech.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
               >
                 <ShoppingBag className="w-4 h-4" />
-                Support
+                Subscribe with sats
               </a>
               <a
                 href="https://github.com/Marc26z/FunWithFreedomTech"
@@ -190,14 +190,14 @@ const Index = () => {
                   Blog
                 </a>
                 <a
-                  href="https://primal.net/marc/support/"
+                  href="https://coffee.funwithfreedomtech.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   <ShoppingBag className="w-5 h-5" />
-                  Support
+                  Subscribe with sats
                 </a>
                 <a
                   href="https://github.com/Marc26z/FunWithFreedomTech"
